@@ -32,9 +32,9 @@ Plus it's a good excuse to stretch into desktop development, stay productive wit
 ## Recent Releases
 
 <!-- releases start -->
+* [ast-grep-rules v0.14.0](https://github.com/joshuadavidthomas/ast-grep-rules/releases/tag/v0.14.0) - 2026-12-16
 * [sveltekit-adapter-cloudflare v0.4.0](https://github.com/joshuadavidthomas/sveltekit-adapter-cloudflare/releases/tag/v0.4.0) - 2026-12-14
 * [backpressure v0.1.0](https://github.com/joshuadavidthomas/backpressure/releases/tag/v0.1.0) - 2026-12-14
-* [ast-grep-rules v0.13.0](https://github.com/joshuadavidthomas/ast-grep-rules/releases/tag/v0.13.0) - 2026-12-10
 * [opencode-agent-memory v0.3.1](https://github.com/joshuadavidthomas/opencode-agent-memory/releases/tag/v0.3.1) - 2026-11-03
 * [zed-django v0.3.1](https://github.com/joshuadavidthomas/zed-django/releases/tag/v0.3.1) - 2026-11-02
 * [opencode-handoff v0.7.0](https://github.com/joshuadavidthomas/opencode-handoff/releases/tag/v0.7.0) - 2026-10-29
