@@ -32,7 +32,7 @@ Plus it's a good excuse to stretch into desktop development, stay productive wit
 ## Recent Releases
 
 <!-- releases start -->
-* [backpressure v0.2.0](https://github.com/joshuadavidthomas/backpressure/releases/tag/v0.2.0) - 2026-12-18
+* [backpressure v0.2.1](https://github.com/joshuadavidthomas/backpressure/releases/tag/v0.2.1) - 2026-12-20
 * [ast-grep-rules v0.14.0](https://github.com/joshuadavidthomas/ast-grep-rules/releases/tag/v0.14.0) - 2026-12-16
 * [sveltekit-adapter-cloudflare v0.4.0](https://github.com/joshuadavidthomas/sveltekit-adapter-cloudflare/releases/tag/v0.4.0) - 2026-12-14
 * [opencode-agent-memory v0.3.1](https://github.com/joshuadavidthomas/opencode-agent-memory/releases/tag/v0.3.1) - 2026-11-03
