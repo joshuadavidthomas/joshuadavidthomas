@@ -32,6 +32,7 @@ Plus it's a good excuse to stretch into desktop development, stay productive wit
 ## Recent Releases
 
 <!-- releases start -->
+* [bloodpressure v0.3.0-blood.1](https://github.com/joshuadavidthomas/bloodpressure/releases/tag/v0.3.0-blood.1) - 2026-12-23
 * [backpressure v0.3.0](https://github.com/joshuadavidthomas/backpressure/releases/tag/v0.3.0) - 2026-12-21
 * [ast-grep-rules v0.14.0](https://github.com/joshuadavidthomas/ast-grep-rules/releases/tag/v0.14.0) - 2026-12-16
 * [sveltekit-adapter-cloudflare v0.4.0](https://github.com/joshuadavidthomas/sveltekit-adapter-cloudflare/releases/tag/v0.4.0) - 2026-12-14
@@ -41,7 +42,6 @@ Plus it's a good excuse to stretch into desktop development, stay productive wit
 * [pi-peon-ping v0.3.0](https://github.com/joshuadavidthomas/pi-peon-ping/releases/tag/v0.3.0) - 2026-10-24
 * [django-github-app v0.12.0](https://github.com/joshuadavidthomas/django-github-app/releases/tag/v0.12.0) - 2026-10-22
 * [opencode-beads v0.9.0](https://github.com/joshuadavidthomas/opencode-beads/releases/tag/v0.9.0) - 2026-10-21
-* [django-language-server v6.1.1](https://github.com/joshuadavidthomas/django-language-server/releases/tag/v6.1.1) - 2026-10-07
 <!-- releases end -->
 
 ## Contributions
